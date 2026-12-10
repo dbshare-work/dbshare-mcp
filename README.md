@@ -13,6 +13,12 @@ DuckDB, and management of your own datasets, public and private.
 /plugin install dbshare --marketplace dbshare-work/dbshare-mcp
 ```
 
+or register just the server:
+
+```
+claude mcp add dbshare -- npx -y dbshare-mcp
+```
+
 **Claude Desktop or any MCP client** — add to your MCP configuration:
 
 ```json
