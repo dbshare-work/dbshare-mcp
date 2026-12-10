@@ -1,6 +1,6 @@
 {
   "name": "dbshare-mcp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "MCP server for dbshare.work: discover, query, and manage DuckDB/Parquet/SQLite datasets shared over the AT Protocol.",
   "type": "module",
   "bin": {

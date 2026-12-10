@@ -1,7 +1,7 @@
 {
   "name": "dbshare",
   "description": "Search, query, and manage DuckDB/Parquet/SQLite datasets shared over the AT Protocol on dbshare.work — SQL via an embedded DuckDB, public and private datasets.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": {
     "name": "dbshare.work",
     "email": "marketing@dbshare.work",
@@ -10,6 +10,14 @@
   "homepage": "https://dbshare.work/docs",
   "repository": "https://github.com/dbshare-work/dbshare-mcp",
   "license": "MIT",
-  "keywords": ["mcp", "duckdb", "parquet", "sqlite", "atproto", "dataset", "sql"],
+  "keywords": [
+    "mcp",
+    "duckdb",
+    "parquet",
+    "sqlite",
+    "atproto",
+    "dataset",
+    "sql"
+  ],
   "mcpServers": "./.mcp.json"
 }
