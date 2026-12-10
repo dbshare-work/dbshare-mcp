@@ -1,0 +1,15 @@
+{
+  "name": "dbshare-work",
+  "owner": {
+    "name": "dbshare.work",
+    "email": "marketing@dbshare.work",
+    "url": "https://dbshare.work"
+  },
+  "plugins": [
+    {
+      "name": "dbshare",
+      "source": "./",
+      "description": "Search, query, and manage DuckDB/Parquet/SQLite datasets shared over the AT Protocol on dbshare.work."
+    }
+  ]
+}

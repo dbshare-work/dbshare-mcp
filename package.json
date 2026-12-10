@@ -1,0 +1,49 @@
+{
+  "name": "dbshare-mcp",
+  "version": "0.1.1",
+  "description": "MCP server for dbshare.work: discover, query, and manage DuckDB/Parquet/SQLite datasets shared over the AT Protocol.",
+  "type": "module",
+  "bin": {
+    "dbshare-mcp": "dist/bin.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dbshare-work/dbshare-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "duckdb",
+    "parquet",
+    "sqlite",
+    "atproto",
+    "dataset"
+  ],
+  "scripts": {
+    "build": "tsup src/bin.ts --format esm --clean",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@atproto/api": "^0.33.3",
+    "@duckdb/node-api": "^2.0.1-r.1",
+    "@modelcontextprotocol/sdk": "^1.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.0",
+    "zod": "^3.25.0"
+  },
+  "homepage": "https://dbshare.work",
+  "bugs": {
+    "url": "https://github.com/dbshare-work/dbshare-mcp/issues"
+  }
+}

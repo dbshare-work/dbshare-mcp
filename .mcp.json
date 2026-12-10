@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dbshare": {
+      "command": "npx",
+      "args": ["-y", "dbshare-mcp@latest"]
+    }
+  }
+}
